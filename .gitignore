@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Data and trained models stay local
+data/*
+!data/.gitkeep
+!data/calendar_overrides.csv
+
+# Frontend
+node_modules/
+frontend/dist/
+
+.DS_Store

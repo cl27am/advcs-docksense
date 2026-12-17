@@ -1,0 +1,5 @@
+{"last_updated": 1797528000, "ttl": 60, "version": "1.1", "data": {"stations": [
+ {"station_id": "a", "num_bikes_available": 5, "num_ebikes_available": 1, "num_docks_available": 10, "num_bikes_disabled": 0, "num_docks_disabled": 0, "is_renting": 1, "is_returning": 1, "last_reported": 1797527990},
+ {"station_id": "b", "num_bikes_available": 0, "num_ebikes_available": 0, "num_docks_available": 19, "num_bikes_disabled": 1, "num_docks_disabled": 0, "is_renting": 1, "is_returning": 1, "last_reported": 1797527980},
+ {"station_id": "c", "num_bikes_available": 0, "num_ebikes_available": 0, "num_docks_available": 0, "num_bikes_disabled": 0, "num_docks_disabled": 0, "is_renting": 0, "is_returning": 0, "last_reported": 86400}
+]}}
